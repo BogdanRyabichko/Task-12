@@ -1,0 +1,9 @@
+{
+  "appName": "Resource Lab",
+  "primaryColor": "#6750A4",
+  "backgroundColor": "#F7F4FC",
+  "darkMode": {
+    "primaryColor": "#D0BCFF",
+    "backgroundColor": "#1C1B1F"
+  }
+}
