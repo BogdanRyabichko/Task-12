@@ -185,7 +185,7 @@ class _ResourceHomePageState extends State<ResourceHomePage>
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 16),
                   child: Slider(
-                    value: _lottieController.value.clamp(0.0, 1.0),
+                    value: _lottieController.value.clamp(0.0, 1.0).toDouble(),
                     onChangeStart: (_) {
                       setState(() => _manualAnimation = true);
                       _lottieController.stop();
